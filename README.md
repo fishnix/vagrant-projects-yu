@@ -1,3 +1,5 @@
+
+
 # Vagrant Projects
 
 This is a collection of useful Vagrant boxes.
@@ -23,6 +25,8 @@ git clone git://github.com/fishnix/chef-repo-yu.git -b vagrant-cookbooks
 
 ### Pick a vagrant box and go (or create your own!)
 
+Each project directory includes its own README with project-specific instructions.
+
 **NOTE:** there is a bug in the latest version of vagrant that may require you to comment out the line that sets up SSH forwarding in your Vagrantfile.
 
 if you see this:  
@@ -42,5 +46,3 @@ with this:
   
 	# SSH
 	#config.vm.forward_port 22, 2222
-  
-  
